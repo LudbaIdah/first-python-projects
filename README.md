@@ -17,6 +17,11 @@ This repository contains my code scripts built during my IGCSEs.
 
 ## 4. Contact Book Manager
 
-* It manages a contact list (just like in your phone) with options to add, view, edit, delete, and list all saved contacts.
-* I made it to help me practice dictionaries and I made it during small coding sessions to avoid burnout.
-* It was built in Coddy and was customized so it displays text to guide the user on what is the user doing.
+- It manages a contact list (just like in your phone) with options to add, view, edit, delete, and list all saved contacts.
+- I made it to help me practice dictionaries and I made it during small coding sessions to avoid burnout.
+- It was built in Coddy and was customized so it displays text to guide the user on what is the user doing.
+
+## 5. Student Records Manager
+
+- It uses sets and dictionaries to store students' information.
+- Each student has an age, course, and grades that this project tracks.
